@@ -23,6 +23,7 @@ Methods
 
 ## `Translator`
 
+inheritdoc
 ```csharp
 public class Exomia.Language.Translator
     : ITranslator
@@ -33,14 +34,14 @@ Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `String` | CurrentLanguage |  | 
+| `String` | CurrentLanguage | inheritdoc | 
 
 
 Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `String` | Format(`String` format, `Object[]` args) |  | 
-| `void` | Load(`String` fileName) |  | 
+| `String` | Format(`String` format, `Object[]` args) | inheritdoc | 
+| `void` | Load(`String` fileName) | inheritdoc | 
 
 
