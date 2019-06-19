@@ -34,14 +34,14 @@ Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `String` | CurrentLanguage | inheritdoc | 
+| `String` | CurrentLanguage | get or set the current language | 
 
 
 Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `String` | Format(`String` format, `Object[]` args) | inheritdoc | 
-| `void` | Load(`String` fileName) | inheritdoc | 
+| `String` | Format(`String` format, `Object[]` args) | format a language string | 
+| `void` | Load(`String` fileName) | load a translation file | 
 
 
