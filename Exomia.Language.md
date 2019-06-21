@@ -28,7 +28,7 @@ public class Exomia.Language.Translator
 
 ## Constructors
 
-<details><summary><code>.ctor</code> .ctor(<code>String</code> translationDirectory, <code>String</code> language = en)</summary><h3>Summary:</h3><p>constructor.</p><h3>Parameter:</h3><p><ul><li><code>translationDirectory</code> - translationDirectory.</li><li><code>language</code> - (Optional) language.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> Translator(<code>String</code> translationDirectory, <code>String</code> language = en)</summary><h3>Summary:</h3><p>constructor.</p><h3>Parameter:</h3><p><ul><li><code>translationDirectory</code> - translationDirectory.</li><li><code>language</code> - (Optional) language.</li></ul></p><hr /></details>
 
 ___
 ## Properties
