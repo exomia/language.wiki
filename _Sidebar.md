@@ -1,5 +1,5 @@
 ##### [Exomia.Language](Exomia.Language)
 
-- [`ITranslator`](Exomia.Language#itranslator)
-- [`Translator`](Exomia.Language#translator)
+- [<code>ITranslator</code>](Exomia.Language#itranslator)
+- [<code>Translator</code>](Exomia.Language#translator)
 
